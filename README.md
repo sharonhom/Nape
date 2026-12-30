@@ -12,6 +12,7 @@ Nape is a wireless trackball input device based on ZMK firmware.
 
 ## Documentation
 
+- [Build guide (English)](doc/build-guide-en.md)
 - [Build guide (Japanese)](doc/build-guide.md)
 
 The firmware configuration is available at [menbou0202/zmk-config-nape](https://github.com/menbou0202/zmk-config-nape).
