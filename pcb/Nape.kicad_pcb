@@ -1072,7 +1072,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C19666"
+		(property "LCSC" "C57112"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -1293,7 +1293,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C19666"
+		(property "LCSC" "C14663"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -3153,7 +3153,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C19666"
+		(property "LCSC" "C14663"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -4033,7 +4033,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C19666"
+		(property "LCSC" "C57112"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -4254,7 +4254,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C15849"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -4475,7 +4475,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C19666"
+		(property "LCSC" "C14663"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -7121,7 +7121,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C19666"
+		(property "LCSC" "C96446"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
